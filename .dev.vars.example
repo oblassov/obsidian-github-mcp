@@ -1,0 +1,4 @@
+# Copy to .dev.vars for `npm run dev` (that file is git-ignored). Never commit real values.
+GITHUB_TOKEN=github_pat_your-fine-grained-token
+GITHUB_REPO=your-name/your-vault-repo
+MCP_PATH_SECRET=a-long-random-string-at-least-24-chars

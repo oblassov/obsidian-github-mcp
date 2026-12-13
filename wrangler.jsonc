@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "obsidian-github-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "vars": {
+    // "owner/repo" of your vault repository, and optionally branch, folder and time zone.
+    "GITHUB_REPO": "",
+    "GITHUB_BRANCH": "",
+    "VAULT_PATH": "",
+    "TIMEZONE": "UTC",
+    "READ_ONLY": "false"
+  }
+  // Secrets (never commit them): GITHUB_TOKEN, MCP_PATH_SECRET
+  // Set with: npx wrangler secret put <NAME>
+}
